@@ -1,0 +1,14 @@
+{
+  "key.category.pulsar.main": "Pulsar",
+  "key.pulsar.toggle": "Toggle Pulsar",
+  "key.pulsar.color": "Next Color (Blue/White/Purple)",
+  "key.pulsar.night": "Night Only On/Off",
+  "key.pulsar.speed_down": "Rotation Slower (hold)",
+  "key.pulsar.speed_up": "Rotation Faster (hold)",
+  "key.pulsar.size_down": "Size Smaller (hold)",
+  "key.pulsar.size_up": "Size Bigger (hold)",
+  "key.pulsar.az_left": "Move Left (hold)",
+  "key.pulsar.az_right": "Move Right (hold)",
+  "key.pulsar.el_up": "Move Up (hold)",
+  "key.pulsar.el_down": "Move Down (hold)"
+}
